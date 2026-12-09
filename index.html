@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Поток — Мультичат, Озвучка (TTS) и Виджеты для стримов</title>
+<style>
+  :root { --bg:#0b0d14; --card:#131722; --border:#23293a; --accent:#9147ff; --cyan:#00e5cc; --green:#10b981; --text:#f8fafc; --muted:#94a3b8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Segoe UI',system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  .container { max-width:1080px; margin:0 auto; padding:0 24px; }
+  header { padding:22px 0; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; }
+  .logo { font-size:22px; font-weight:800; letter-spacing:.5px; display:flex; align-items:center; gap:10px; }
+  .logo span { color:var(--cyan); }
+  .hero { text-align:center; padding:72px 0 56px; background:radial-gradient(circle at 50% 0%, rgba(145,71,255,.22), transparent 65%); }
+  .pill { display:inline-block; background:rgba(0,229,204,.12); color:var(--cyan); border:1px solid rgba(0,229,204,.3); padding:5px 14px; border-radius:999px; font-size:13px; font-weight:600; margin-bottom:18px; }
+  h1 { font-size:44px; line-height:1.15; margin-bottom:18px; }
+  .sub { max-width:680px; margin:0 auto 32px; color:var(--muted); font-size:18px; }
+  .btns { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+  .btn-primary { background:linear-gradient(135deg,#9147ff,#6d28d9); color:#fff; text-decoration:none; padding:15px 30px; border-radius:12px; font-weight:700; font-size:16px; box-shadow:0 8px 25px rgba(145,71,255,.4); transition:.2s; }
+  .btn-primary:hover { transform:translateY(-2px); }
+  .btn-sec { background:var(--card); border:1px solid var(--border); color:#fff; text-decoration:none; padding:15px 26px; border-radius:12px; font-weight:600; font-size:16px; }
+  .platforms { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:34px; }
+  .plat { background:var(--card); border:1px solid var(--border); padding:7px 14px; border-radius:8px; font-size:13.5px; font-weight:600; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; padding:36px 0 64px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:24px; }
+  .card h3 { font-size:18px; margin-bottom:8px; color:#fff; }
+  .card p { color:var(--muted); font-size:14.5px; }
+  footer { border-top:1px solid var(--border); padding:28px 0; text-align:center; color:var(--muted); font-size:14px; }
+  footer a { color:var(--cyan); text-decoration:none; }
+  @media(max-width:640px){ h1{font-size:32px;} }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">⚡ ПОТОК <span>PRO</span></div>
+    <a href="#download" class="btn-sec" style="padding:9px 18px;font-size:14px;">Скачать v1.0</a>
+  </header>
+
+  <section class="hero" id="download">
+    <div class="pill">🎁 24 часа полного доступа бесплатно на любом ПК</div>
+    <h1>Единый мультичат, озвучка и виджеты для стримеров</h1>
+    <p class="sub">Объединяйте чаты 5 площадок и донаты в одном окне, выводите оверлей поверх игр без потери FPS и подключайте 6 готовых виджетов в OBS Studio.</p>
+    <div class="btns">
+      <!-- ЗАМЕНИ ССЫЛКУ НИЖЕ НА ПРЯМУЮ ССЫЛКУ ИЗ GITHUB RELEASES -->
+      <a href="https://github.com" class="btn-primary">⬇ Скачать Поток (Windows x64)</a>
+      <a href="https://vk.com" target="_blank" class="btn-sec">💬 Сообщество и поддержка ВК</a>
+    </div>
+    <div class="platforms">
+      <div class="plat" style="border-color:#9147ff">Twitch</div>
+      <div class="plat" style="border-color:#ff0000">YouTube</div>
+      <div class="plat" style="border-color:#0077ff">VK Видео Live</div>
+      <div class="plat" style="border-color:#00a550">RuTube</div>
+      <div class="plat" style="border-color:#53fc18">Kick</div>
+      <div class="plat" style="border-color:#f57d07">DonationAlerts</div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h3>💬 Мультичат + анимированные смайлы</h3>
+      <p>Единая лента сообщений с поддержкой смайлов Twitch, 7TV, BTTV, FFZ и Kick, общий счётчик зрителей, лайков и отправка ответов во все чаты сразу.</p>
+    </div>
+    <div class="card">
+      <h3>🎙 Умная озвучка чата (TTS)</h3>
+      <p>Нейросетевые голоса Edge TTS и Windows SAPI без нагрузки на видеокарту. Отдельный голос на каждую площадку, словарь замен и фильтр мата.</p>
+    </div>
+    <div class="card">
+      <h3>🎮 Игровой оверлей поверх игр</h3>
+      <p>6 стильных тем (включая Sci-Fi HUD и неоновые капсулы), 5 анимаций появления и режим сквозного клика, чтобы окно не мешало в игре.</p>
+    </div>
+    <div class="card">
+      <h3>📺 6 готовых виджетов для OBS</h3>
+      <p>Прозрачный чат, капсулы онлайна и лайков, оповещения о донатах, таймер донатона, говорящий PNG-аватар и экран паузы (BRB).</p>
+    </div>
+    <div class="card">
+      <h3>🤖 Чат-бот, плагины (.dll) и JS</h3>
+      <p>Встроенные автоответы на команды (!команды, !дс, !тг, !правила), поддержка внешних .dll-модулей и редактор пользовательских скриптов.</p>
+    </div>
+    <div class="card">
+      <h3>⚡ Запуск из одного файла</h3>
+      <p>Никаких сложных установок: распакуйте архив и запустите Potok.exe. Внутри архива также лежит подробная визуальная инструкция.</p>
+    </div>
+  </section>
+
+  <footer>
+    Поток — инструмент для стримеров &bull; <a href="https://vk.com" target="_blank">Техподдержка ВКонтакте</a>
+  </footer>
+</div>
+</body>
+</html>
